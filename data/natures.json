@@ -1,0 +1,177 @@
+[
+ {
+  "key": "adamant",
+  "name_en": "Adamant",
+  "name_zh": "固執",
+  "increased_stat": "attack",
+  "decreased_stat": "special-attack"
+ },
+ {
+  "key": "bashful",
+  "name_en": "Bashful",
+  "name_zh": "害羞",
+  "increased_stat": null,
+  "decreased_stat": null
+ },
+ {
+  "key": "bold",
+  "name_en": "Bold",
+  "name_zh": "大膽",
+  "increased_stat": "defense",
+  "decreased_stat": "attack"
+ },
+ {
+  "key": "brave",
+  "name_en": "Brave",
+  "name_zh": "勇敢",
+  "increased_stat": "attack",
+  "decreased_stat": "speed"
+ },
+ {
+  "key": "calm",
+  "name_en": "Calm",
+  "name_zh": "溫和",
+  "increased_stat": "special-defense",
+  "decreased_stat": "attack"
+ },
+ {
+  "key": "careful",
+  "name_en": "Careful",
+  "name_zh": "慎重",
+  "increased_stat": "special-defense",
+  "decreased_stat": "special-attack"
+ },
+ {
+  "key": "docile",
+  "name_en": "Docile",
+  "name_zh": "坦率",
+  "increased_stat": null,
+  "decreased_stat": null
+ },
+ {
+  "key": "gentle",
+  "name_en": "Gentle",
+  "name_zh": "溫順",
+  "increased_stat": "special-defense",
+  "decreased_stat": "defense"
+ },
+ {
+  "key": "hardy",
+  "name_en": "Hardy",
+  "name_zh": "勤奮",
+  "increased_stat": null,
+  "decreased_stat": null
+ },
+ {
+  "key": "hasty",
+  "name_en": "Hasty",
+  "name_zh": "急躁",
+  "increased_stat": "speed",
+  "decreased_stat": "defense"
+ },
+ {
+  "key": "impish",
+  "name_en": "Impish",
+  "name_zh": "淘氣",
+  "increased_stat": "defense",
+  "decreased_stat": "special-attack"
+ },
+ {
+  "key": "jolly",
+  "name_en": "Jolly",
+  "name_zh": "爽朗",
+  "increased_stat": "speed",
+  "decreased_stat": "special-attack"
+ },
+ {
+  "key": "lax",
+  "name_en": "Lax",
+  "name_zh": "樂天",
+  "increased_stat": "defense",
+  "decreased_stat": "special-defense"
+ },
+ {
+  "key": "lonely",
+  "name_en": "Lonely",
+  "name_zh": "怕寂寞",
+  "increased_stat": "attack",
+  "decreased_stat": "defense"
+ },
+ {
+  "key": "mild",
+  "name_en": "Mild",
+  "name_zh": "慢吞吞",
+  "increased_stat": "special-attack",
+  "decreased_stat": "defense"
+ },
+ {
+  "key": "modest",
+  "name_en": "Modest",
+  "name_zh": "內斂",
+  "increased_stat": "special-attack",
+  "decreased_stat": "attack"
+ },
+ {
+  "key": "naive",
+  "name_en": "Naive",
+  "name_zh": "天真",
+  "increased_stat": "speed",
+  "decreased_stat": "special-defense"
+ },
+ {
+  "key": "naughty",
+  "name_en": "Naughty",
+  "name_zh": "頑皮",
+  "increased_stat": "attack",
+  "decreased_stat": "special-defense"
+ },
+ {
+  "key": "quiet",
+  "name_en": "Quiet",
+  "name_zh": "冷靜",
+  "increased_stat": "special-attack",
+  "decreased_stat": "speed"
+ },
+ {
+  "key": "quirky",
+  "name_en": "Quirky",
+  "name_zh": "浮躁",
+  "increased_stat": null,
+  "decreased_stat": null
+ },
+ {
+  "key": "rash",
+  "name_en": "Rash",
+  "name_zh": "馬虎",
+  "increased_stat": "special-attack",
+  "decreased_stat": "special-defense"
+ },
+ {
+  "key": "relaxed",
+  "name_en": "Relaxed",
+  "name_zh": "悠閒",
+  "increased_stat": "defense",
+  "decreased_stat": "speed"
+ },
+ {
+  "key": "sassy",
+  "name_en": "Sassy",
+  "name_zh": "自大",
+  "increased_stat": "special-defense",
+  "decreased_stat": "speed"
+ },
+ {
+  "key": "serious",
+  "name_en": "Serious",
+  "name_zh": "認真",
+  "increased_stat": null,
+  "decreased_stat": null
+ },
+ {
+  "key": "timid",
+  "name_en": "Timid",
+  "name_zh": "膽小",
+  "increased_stat": "speed",
+  "decreased_stat": "attack"
+ }
+]

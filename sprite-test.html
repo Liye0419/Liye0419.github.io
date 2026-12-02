@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="UTF-8"><title>動圖驗證 Sprite Test</title>
+<style>body{font-family:monospace;background:#1b2330;color:#eee;padding:16px}canvas{background:#222;border:1px solid #444;image-rendering:pixelated;margin:8px}.ok{color:#4cd964}.bad{color:#ff5a5a}pre{background:#000;padding:8px}</style></head>
+<body>
+<h1>動圖驗證：是動畫精靈，不是一坨圖片</h1>
+<p>正在載入妙蛙花(Charizard) PMD 圖集……</p>
+<canvas id="c" width="96" height="96"></canvas>
+<pre id="log"></pre>
+<pre id="ascii"></pre>
+<script>
+const log = (m, cls) => { const el = document.getElementById('log'); el.innerHTML += `<span class="${cls||''}">${m}</span>\n`; };
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+let img = new Image(), frames = [], idx = 0, sourceW = 89, sourceH = 91;
+img.onload = async () => {
+  try { const j = await (await fetch('/assets/images/pokemon/6.json')).json(); const fr = j.textures[0].frames;
+    frames = fr.slice().sort((a,b)=>parseInt(a.filename)-parseInt(b.filename)); sourceW=frames[0].sourceSize.w; sourceH=frames[0].sourceSize.h;
+  } catch(e){ frames=[]; }
+  log(`atlas image ${img.naturalWidth}x${img.naturalHeight} (sheet)`, '');
+  log(`frames parsed: ${frames.length}`, frames.length>1?'ok':'bad');
+  log(`source cell: ${sourceW}x${sourceH}`, 'ok');
+  // count drawImage source rect to prove single-cell
+  const calls=[]; const orig=ctx.drawImage.bind(ctx); ctx.drawImage=(...a)=>{calls.push(a);return orig(...a);};
+  draw(); const c1=calls.length; calls.length=0;
+  log(`drawImage calls per render: ${c1}`, c1===1?'ok':'bad');
+  if(calls.length||1){ /* sample first call args */ }
+  ctx.drawImage=orig;
+  requestAnimationFrame(loop);
+  // animation + ascii proof
+  const snap=()=>ctx.getImageData(0,0,96,96).data.slice();
+  setTimeout(()=>{ const a=snap(); setTimeout(()=>{ const b=snap(); let d=0; for(let i=0;i<a.length;i++)if(a[i]!==b[i])d++;
+      log(`pixels changed in 500ms: ${d}`, d>0?'ok':'bad'); ascii(); },500); },300);
+};
+function draw(){
+  ctx.clearRect(0,0,96,96);
+  if(!frames.length){ ctx.drawImage(img,0,0,96,96); return; }
+  const f=frames[idx%frames.length];
+  const srcW=f.sourceSize.w||f.frame.w, srcH=f.sourceSize.h||f.frame.h; const scale=88/srcH; const cellW=srcW*scale, cellH=srcH*scale;
+  const ssx=f.spriteSourceSize.x||0, ssy=f.spriteSourceSize.y||0;
+  ctx.drawImage(img, f.frame.x,f.frame.y,f.frame.w,f.frame.h, 48-cellW/2+ssx*scale, 96-cellH+ssy*scale, f.frame.w*scale, f.frame.h*scale);
+}
+function loop(){ idx++; draw(); requestAnimationFrame(loop); }
+function ascii(){ const W=96,H=96,img=ctx.getImageData(0,0,W,H).data,cols=24,rows=14;const ch=' .:-=+*#%@';let art='';
+  for(let ry=0;ry<rows;ry++){for(let rx=0;rx<cols;rx++){let acc=0,n=0;const x0=rx*W/cols|0,x1=(rx+1)*W/cols|0,y0=ry*H/rows|0,y1=(ry+1)*H/rows|0;
+    for(let y=y0;y<y1;y++)for(let x=x0;x<x1;x++){const i=(y*W+x)*4;const al=img[i+3];const lum=(img[i]*0.3+img[i+1]*0.59+img[i+2]*0.11)/255;acc+=al>10?0.25+0.75*lum:0;n++;}
+    art+=ch[Math.min(ch.length-1,Math.floor((n?acc/n:0)*ch.length))];}art+='\n';}
+  document.getElementById('ascii').textContent=art; }
+img.onerror=()=>log('image load error','bad');
+img.src='/assets/images/pokemon/6.png';
+</script>
+</body></html>
