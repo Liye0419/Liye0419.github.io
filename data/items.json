@@ -376,5 +376,649 @@
   "name_zh": "美麗空殼",
   "category": "held-items",
   "effect": "Held: Holder can bypass all trapping effects and switch out. Multi-turn moves still cannot be switched out of."
+ },
+ {
+  "key": "gengarite",
+  "name_en": "gengarite",
+  "name_zh": "耿鬼進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "gardevoirite",
+  "name_en": "gardevoirite",
+  "name_zh": "沙奈朵進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "ampharosite",
+  "name_en": "ampharosite",
+  "name_zh": "電龍進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "venusaurite",
+  "name_en": "venusaurite",
+  "name_zh": "妙蛙花進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "charizardite-x",
+  "name_en": "charizardite-x",
+  "name_zh": "噴火龍進化石Ｘ",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "blastoisinite",
+  "name_en": "blastoisinite",
+  "name_zh": "水箭龜進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "mewtwonite-x",
+  "name_en": "mewtwonite-x",
+  "name_zh": "超夢進化石Ｘ",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "mewtwonite-y",
+  "name_en": "mewtwonite-y",
+  "name_zh": "超夢進化石Ｙ",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "blazikenite",
+  "name_en": "blazikenite",
+  "name_zh": "火焰雞進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "medichamite",
+  "name_en": "medichamite",
+  "name_zh": "恰雷姆進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "houndoominite",
+  "name_en": "houndoominite",
+  "name_zh": "黑魯加進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "aggronite",
+  "name_en": "aggronite",
+  "name_zh": "波士可多拉進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "banettite",
+  "name_en": "banettite",
+  "name_zh": "詛咒娃娃進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "tyranitarite",
+  "name_en": "tyranitarite",
+  "name_zh": "班基拉斯進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "scizorite",
+  "name_en": "scizorite",
+  "name_zh": "巨鉗螳螂進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "pinsirite",
+  "name_en": "pinsirite",
+  "name_zh": "凱羅斯進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "aerodactylite",
+  "name_en": "aerodactylite",
+  "name_zh": "化石翼龍進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "lucarionite",
+  "name_en": "lucarionite",
+  "name_zh": "路卡利歐進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "abomasite",
+  "name_en": "abomasite",
+  "name_zh": "暴雪王進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "kangaskhanite",
+  "name_en": "kangaskhanite",
+  "name_zh": "袋獸進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "gyaradosite",
+  "name_en": "gyaradosite",
+  "name_zh": "暴鯉龍進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "absolite",
+  "name_en": "absolite",
+  "name_zh": "阿勃梭魯進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "charizardite-y",
+  "name_en": "charizardite-y",
+  "name_zh": "噴火龍進化石Ｙ",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "alakazite",
+  "name_en": "alakazite",
+  "name_zh": "胡地進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "heracronite",
+  "name_en": "heracronite",
+  "name_zh": "赫拉克羅斯進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "mawilite",
+  "name_en": "mawilite",
+  "name_zh": "大嘴娃進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "manectite",
+  "name_en": "manectite",
+  "name_zh": "雷電獸進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "garchompite",
+  "name_en": "garchompite",
+  "name_zh": "烈咬陸鯊進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "latiasite",
+  "name_en": "latiasite",
+  "name_zh": "拉帝亞斯進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "latiosite",
+  "name_en": "latiosite",
+  "name_zh": "拉帝歐斯進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "swampertite",
+  "name_en": "swampertite",
+  "name_zh": "巨沼怪進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "sceptilite",
+  "name_en": "sceptilite",
+  "name_zh": "蜥蜴王進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "sablenite",
+  "name_en": "sablenite",
+  "name_zh": "勾魂眼進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "altarianite",
+  "name_en": "altarianite",
+  "name_zh": "七夕青鳥進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "galladite",
+  "name_en": "galladite",
+  "name_zh": "艾路雷朵進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "audinite",
+  "name_en": "audinite",
+  "name_zh": "差不多娃娃進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "metagrossite",
+  "name_en": "metagrossite",
+  "name_zh": "巨金怪進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "sharpedonite",
+  "name_en": "sharpedonite",
+  "name_zh": "巨牙鯊進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "slowbronite",
+  "name_en": "slowbronite",
+  "name_zh": "呆殼獸進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "steelixite",
+  "name_en": "steelixite",
+  "name_zh": "大鋼蛇進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "pidgeotite",
+  "name_en": "pidgeotite",
+  "name_zh": "大比鳥進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "glalitite",
+  "name_en": "glalitite",
+  "name_zh": "冰鬼護進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "diancite",
+  "name_en": "diancite",
+  "name_zh": "蒂安希進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "cameruptite",
+  "name_en": "cameruptite",
+  "name_zh": "噴火駝進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "lopunnite",
+  "name_en": "lopunnite",
+  "name_zh": "長耳兔進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "salamencite",
+  "name_en": "salamencite",
+  "name_zh": "暴飛龍進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "beedrillite",
+  "name_en": "beedrillite",
+  "name_zh": "大針蜂進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "clefablite",
+  "name_en": "clefablite",
+  "name_zh": "皮可西進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "victreebelite",
+  "name_en": "victreebelite",
+  "name_zh": "大食花進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "starminite",
+  "name_en": "starminite",
+  "name_zh": "寶石海星進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "dragoninite",
+  "name_en": "dragoninite",
+  "name_zh": "快龍進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "meganiumite",
+  "name_en": "meganiumite",
+  "name_zh": "大竺葵進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "feraligite",
+  "name_en": "feraligite",
+  "name_zh": "大力鱷進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "skarmorite",
+  "name_en": "skarmorite",
+  "name_zh": "盔甲鳥進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "froslassite",
+  "name_en": "froslassite",
+  "name_zh": "雪妖女進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "heatranite",
+  "name_en": "heatranite",
+  "name_zh": "席多藍恩進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "darkranite",
+  "name_en": "darkranite",
+  "name_zh": "達克萊伊進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "emboarite",
+  "name_en": "emboarite",
+  "name_zh": "炎武王進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "excadrite",
+  "name_en": "excadrite",
+  "name_zh": "龍頭地鼠進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "scolipite",
+  "name_en": "scolipite",
+  "name_zh": "蜈蚣王進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "scraftinite",
+  "name_en": "scraftinite",
+  "name_zh": "頭巾混混進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "eelektrossite",
+  "name_en": "eelektrossite",
+  "name_zh": "麻麻鰻魚王進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "chandelurite",
+  "name_en": "chandelurite",
+  "name_zh": "水晶燈火靈進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "chesnaughtite",
+  "name_en": "chesnaughtite",
+  "name_zh": "布里卡隆進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "delphoxite",
+  "name_en": "delphoxite",
+  "name_zh": "妖火紅狐進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "greninjite",
+  "name_en": "greninjite",
+  "name_zh": "甲賀忍蛙進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "pyroarite",
+  "name_en": "pyroarite",
+  "name_zh": "火炎獅進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "floettite",
+  "name_en": "floettite",
+  "name_zh": "花葉蒂進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "malamarite",
+  "name_en": "malamarite",
+  "name_zh": "烏賊王進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "barbaracite",
+  "name_en": "barbaracite",
+  "name_zh": "龜足巨鎧進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "dragalgite",
+  "name_en": "dragalgite",
+  "name_zh": "毒藻龍進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "hawluchanite",
+  "name_en": "hawluchanite",
+  "name_zh": "摔角鷹人進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "zygardite",
+  "name_en": "zygardite",
+  "name_zh": "基格爾德進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "drampanite",
+  "name_en": "drampanite",
+  "name_zh": "老翁龍進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "zeraorite",
+  "name_en": "zeraorite",
+  "name_zh": "捷拉奧拉進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "falinksite",
+  "name_en": "falinksite",
+  "name_zh": "列陣兵進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "raichunite-x",
+  "name_en": "raichunite-x",
+  "name_zh": "雷丘進化石Ｘ",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "raichunite-y",
+  "name_en": "raichunite-y",
+  "name_zh": "雷丘進化石Ｙ",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "chimechite",
+  "name_en": "chimechite",
+  "name_zh": "風鈴鈴進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "absolite-z",
+  "name_en": "absolite-z",
+  "name_zh": "阿勃梭魯進化石Ｚ",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "staraptite",
+  "name_en": "staraptite",
+  "name_zh": "姆克鷹進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "garchompite-z",
+  "name_en": "garchompite-z",
+  "name_zh": "烈咬陸鯊進化石Ｚ",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "lucarionite-z",
+  "name_en": "lucarionite-z",
+  "name_zh": "路卡利歐進化石Ｚ",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "golurkite",
+  "name_en": "golurkite",
+  "name_zh": "泥偶巨人進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "meowsticite",
+  "name_en": "meowsticite",
+  "name_zh": "超能妙喵進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "crabominite",
+  "name_en": "crabominite",
+  "name_zh": "好勝毛蟹進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "golisopite",
+  "name_en": "golisopite",
+  "name_zh": "具甲武者進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "magearnite",
+  "name_en": "magearnite",
+  "name_zh": "瑪機雅娜進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "scovillainite",
+  "name_en": "scovillainite",
+  "name_zh": "狠辣椒進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "baxcalibrite",
+  "name_en": "baxcalibrite",
+  "name_zh": "戟脊龍進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "tatsugirinite",
+  "name_en": "tatsugirinite",
+  "name_zh": "米立龍進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
+ },
+ {
+  "key": "glimmoranite",
+  "name_en": "glimmoranite",
+  "name_zh": "晶光花進化石",
+  "category": "mega-stones",
+  "effect": "Mega Stone for Mega Evolution."
  }
 ]
